@@ -1,0 +1,41 @@
+date,line,shift,units_produced,target_units,downtime_minutes,downtime_reason,defects,defect_type
+2026-11-24,Line 1,A,921,1000,0,,3,label
+2026-11-24,Line 1,B,947,1000,0,,7,label
+2026-11-24,Line 2,A,968,1000,0,,3,dimension
+2026-11-24,Line 2,B,944,1000,20,changeover,3,scratch
+2026-11-25,Line 1,A,,1000,35,bearing failure,3,scratch
+2026-11-25,Line 1,B,949,1000,35,bearing failure,2,label
+2026-11-25,Line 2,A,920,1000,0,,2,label
+2026-11-25,Line 2,B,924,1000,0,,6,dimension
+2026-11-26,Line 1,A,940,1000,10,changeover,10,label
+2026-11-26,Line 1,B,943,1000,0,,3,label
+2026-11-26,Line 2,A,909,1000,0,,10,label
+2026-11-26,Line 2,B,920,1000,0,,11,scratch
+2026-11-27,Line 1,A,899,1000,35,bearing failure,8,dimension
+2026-11-27,Line 1,B,902,1000,20,changeover,11,dimension
+2026-11-27,Line 2,A,912,1000,0,,13,scratch
+2026-11-27,Line 2,B,950,1000,0,,11,dimension
+2026-11-28,Line 1,A,859,1000,20,changeover,6,label
+2026-11-28,Line 1,B,918,1000,0,,3,label
+2026-11-28,Line 2,A,878,1000,0,,9,dimension
+2026-11-28,Line 2,B,958,1000,0,,12,scratch
+2026-11-29,Line 1,A,934,1000,10,changeover,7,label
+2026-11-29,Line 1,B,884,1000,10,changeover,11,dimension
+2026-11-29,Line 2,A,896,1000,0,,6,dimension
+2026-11-29,Line 2,B,911,1000,0,,2,label
+2026-11-30,Line 1,A,914,1000,20,changeover,6,label
+2026-11-30,Line 1,B,881,1000,20,changeover,12,dimension
+2026-11-30,Line 2,A,968,1000,0,,11,scratch
+2026-11-30,Line 2,B,935,1000,20,changeover,2,scratch
+2026-12-01,Line 1,A,932,1000,0,,8,dimension
+2026-12-01,Line 1,B,911,1000,20,changeover,3,scratch
+2026-12-01,Line 2,A,888,1000,0,,15,dimension
+2026-12-01,Line 2,B,943,1000,35,bearing failure,6,label
+2026-12-02,Line 1,A,901,1000,20,changeover,5,scratch
+2026-12-02,Line 1,B,946,1000,0,,4,scratch
+2026-12-02,Line 2,A,932,1000,20,changeover,15,label
+2026-12-02,Line 2,B,955,1000,0,,6,dimension
+2026-12-03,Line 1,A,966,1000,10,changeover,11,label
+2026-12-03,Line 1,B,540,1000,10,changeover,4,label
+2026-12-03,Line 2,A,984,1000,0,,9,label
+2026-12-03,Line 2,B,863,1000,35,bearing failure,8,dimension
